@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TravelLife — Туристический блог</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 1. Шапка сайта -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">TravelLife</a>
+      
+      <nav class="main-nav">
+        <ul>
+          <li><a href="#">Главная</a></li>
+          <li><a href="#">Страны</a></li>
+          <li><a href="#">Маршруты</a></li>
+          <li><a href="#">Советы</a></li>
+          <li><a href="#">Блог</a></li>
+          <li><a href="#">О нас</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <form class="search-form">
+          <label for="site-search" class="visually-hidden">Поиск по блогу</label>
+          <input id="site-search" type="text" placeholder="Поиск по блогу...">
+          <button type="submit">Найти</button>
+        </form>
+        <a href="#" class="btn-login">Войти</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Основное содержимое -->
+  <main class="container main-layout">
+    
+    <div class="content-column">
+      
+      <!-- 2. Hero-секция -->
+      <section class="hero-section">
+        <div class="hero-text">
+          <h1>Открывай мир вместе с нами</h1>
+          <p>Путешествия вдохновляют, расширяют горизонты и делают жизнь ярче. Делимся маршрутами, советами и личными историями из разных уголков планеты.</p>
+          <a href="#articles" class="btn-primary">Найти свое путешествие</a>
+        </div>
+
+        <figure class="hero-media">
+          <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MDAiIGhlaWdodD0iMzAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjMDI4NGM3Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iNzAiIHI9IjM1IiBmaWxsPSIjZmRlMDQ3Ii8+PHBvbHlnb24gcG9pbnRzPSIwLDMwMCAxODAsMTIwIDM1MCwzMDAiIGZpbGw9IiMwMzY5YTEiLz48cG9seWdvbiBwb2ludHM9IjIyMCwzMDAgNDIwLDkwIDYwMCwzMDAiIGZpbGw9IiMwNzU5ODUiLz48L3N2Zz4=" alt="Путешественник с картой в горах">
+          <figcaption>«Мир — это книга, и те, кто не путешествуют, читают только одну страницу»</figcaption>
+        </figure>
+
+        <ul class="hero-features">
+          <li><strong>Реальные маршруты</strong> и советы</li>
+          <li><strong>Яркие фото</strong> и честные отзывы</li>
+          <li><strong>Вдохновение</strong> для новых открытий</li>
+        </ul>
+      </section>
+
+      <!-- 3. Популярные статьи -->
+      <section id="articles" class="articles-section">
+        <div class="section-header">
+          <h2>Популярные статьи</h2>
+          <a href="#" class="view-all">Все статьи →</a>
+        </div>
+
+        <div class="articles-grid">
+          <article class="article-card">
+            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjMzhiZGY4Ii8+PHJlY3QgeT0iMTMwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSI3MCIgZmlsbD0iIzAyODRjNyIvPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjUwIiByPSIyNSIgZmlsbD0iI2ZlZjA4YSIvPjwvc3ZnPg==" alt="Побережье Италии">
+            <div class="article-body">
+              <h3>Идеальные выходные в Италии</h3>
+              <p>Маршрут по живописным городам, вкусная кухня и атмосфера настоящей Европы.</p>
+              <div class="article-meta">
+                <time datetime="2025-05-12">12 мая 2025</time> • 5 мин • 128
+              </div>
+            </div>
+          </article>
+
+          <article class="article-card">
+            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjMGYxNzJhIi8+PHBhdGggZD0iTTAsNjAgUTE1MCwyMCAzMDAsNzAgVDQwMCw1MCIgc3Ryb2tlPSIjMzRkMzk5IiBzdHJva2Utd2lkdGg9IjE4IiBmaWxsPSJub25lIi8+PHBvbHlnb24gcG9pbnRzPSI1MCwyMDAgMjAwLDgwIDM1MCwyMDAiIGZpbGw9IiMxZTI5M2IiLz48L3N2Zz4=" alt="Водопад в Исландии">
+            <div class="article-body">
+              <h3>Невероятная природа Исландии</h3>
+              <p>Вулканы, водопады и северное сияние — путешествие, которое останется в сердце.</p>
+              <div class="article-meta">
+                <time datetime="2025-05-08">8 мая 2025</time> • 8 мин • 94
+              </div>
+            </div>
+          </article>
+
+          <article class="article-card">
+            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjN2RkM2ZjIi8+PHJlY3QgeT0iMTQwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSI2MCIgZmlsbD0iI2ZkZTY4YSIvPjxyZWN0IHk9IjExNSIgd2lkdGg9IjEwMCUiIGhlaWdodD0iMjUiIGZpbGw9IiMwZWE1ZTkiLz48L3N2Zz4=" alt="Пляж в Таиланде">
+            <div class="article-body">
+              <h3>Что нужно знать перед поездкой в Таиланд</h3>
+              <p>Виза, бюджет, особенности культуры и полезные лайфхаки для новичков.</p>
+              <div class="article-meta">
+                <time datetime="2025-04-28">28 апреля 2025</time> • 6 мин • 210
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 4. Полезные советы -->
+      <section class="tips-section">
+        <div class="section-header">
+          <h2>Полезные советы</h2>
+        </div>
+
+        <div class="tips-grid">
+          <article class="tip-card">
+            <h3>Как спланировать путешествие</h3>
+            <p>Пошаговый план подготовки от выбора маршрута до возвращения домой.</p>
+            <a href="#">Читать →</a>
+          </article>
+
+          <article class="tip-card">
+            <h3>Как сэкономить в поездке</h3>
+            <p>Рабочие способы путешествовать больше и тратить меньше.</p>
+            <a href="#">Читать →</a>
+          </article>
+
+          <article class="tip-card">
+            <h3>Безопасность в путешествии</h3>
+            <p>Как избежать неприятностей и быть готовым к любым ситуациям.</p>
+            <a href="#">Читать →</a>
+          </article>
+
+          <article class="tip-card">
+            <h3>Как делать красивые фото</h3>
+            <p>Простые советы для ярких снимков с любого ракурса.</p>
+            <a href="#">Читать →</a>
+          </article>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- 5. Боковая панель (Aside) -->
+    <aside class="sidebar">
+      
+      <section class="widget">
+        <h3>Категории</h3>
+        <ul class="category-list">
+          <li><a href="#"><span>Европа</span> <span class="badge">45</span></a></li>
+          <li><a href="#"><span>Азия</span> <span class="badge">38</span></a></li>
+          <li><a href="#"><span>Америка</span> <span class="badge">27</span></a></li>
+          <li><a href="#"><span>Африка</span> <span class="badge">18</span></a></li>
+          <li><a href="#"><span>Океания</span> <span class="badge">12</span></a></li>
+          <li><a href="#"><span>Советы</span> <span class="badge">32</span></a></li>
+        </ul>
+      </section>
+
+      <section class="widget subscribe-widget">
+        <h3>Подпишитесь на обновления</h3>
+        <p>Получайте новые статьи, маршруты и полезные советы на email.</p>
+        <form class="subscribe-form">
+          <label for="sub-email" class="visually-hidden">Ваш email</label>
+          <input id="sub-email" type="email" placeholder="Ваш email" required>
+          <button type="submit" class="btn-primary">Подписаться</button>
+        </form>
+      </section>
+
+      <section class="widget">
+        <h3>Популярные направления</h3>
+        <ul class="destinations-list">
+          <li>
+            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCI+PHJlY3Qgd2lkdGg9IjIwIiBoZWlnaHQ9IjYwIiBmaWxsPSIjMTZhMzRhIi8+PHJlY3QgeD0iMjAiIHdpZHRoPSIyMCIgaGVpZ2h0PSI2MCIgZmlsbD0iI2Y4ZmFmYyIvPjxyZWN0IHg9IjQwIiB3aWR0aD0iMjAiIGhlaWdodD0iNjAiIGZpbGw9IiNkYzI2MjYiLz48L3N2Zz4=" alt="Италия">
+            <div>
+              <strong>Италия</strong>
+              <span>Рим, Флоренция, Венеция</span>
+            </div>
+          </li>
+          <li>
+            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCI+PHJlY3Qgd2lkdGg9IjYwIiBoZWlnaHQ9IjYwIiBmaWxsPSIjZjhmYWZjIi8+PGNpcmNsZSBjeD0iMzAiIGN5PSIzMCIgcj0iMTQiIGZpbGw9IiNkYzI2MjYiLz48L3N2Zz4=" alt="Япония">
+            <div>
+              <strong>Япония</strong>
+              <span>Токио, Киото, Осака</span>
+            </div>
+          </li>
+          <li>
+            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCI+PHJlY3Qgd2lkdGg9IjYwIiBoZWlnaHQ9IjYwIiBmaWxsPSIjMDI4NGM3Ii8+PGNpcmNsZSBjeD0iMzAiIGN5PSIzMCIgcj0iMTYiIGZpbGw9IiNmZGUwNDciLz48L3N2Zz4=" alt="Таиланд">
+            <div>
+              <strong>Таиланд</strong>
+              <span>Бангкок, Пхукет, Краби</span>
+            </div>
+          </li>
+          <li>
+            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCI+PHJlY3Qgd2lkdGg9IjYwIiBoZWlnaHQ9IjYwIiBmaWxsPSIjMDM2OWExIi8+PHBvbHlnb24gcG9pbnRzPSIwLDYwIDMwLDIwIDYwLDYwIiBmaWxsPSIjZTJlOGYwIi8+PC9zdmc+" alt="Исландия">
+            <div>
+              <strong>Исландия</strong>
+              <span>Рейкьявик, Золотое кольцо</span>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+    </aside>
+
+  </main>
+
+  <!-- 6. Подвал сайта -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo">TravelLife</a>
+        <p>Ваш проводник в мире увлекательных путешествий и ярких открытий.</p>
+        <div class="socials">
+          <a href="#">VK</a>
+          <a href="#">TG</a>
+          <a href="#">YT</a>
+        </div>
+      </div>
+
