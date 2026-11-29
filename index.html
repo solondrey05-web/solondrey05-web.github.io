@@ -3,214 +3,251 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TravelLife — Туристический блог</title>
+  <title>Learnify — Онлайн-школа</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-  <!-- 1. Шапка сайта -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="#" class="logo">TravelLife</a>
-      
-      <nav class="main-nav">
-        <ul>
-          <li><a href="#">Главная</a></li>
-          <li><a href="#">Страны</a></li>
-          <li><a href="#">Маршруты</a></li>
-          <li><a href="#">Советы</a></li>
-          <li><a href="#">Блог</a></li>
-          <li><a href="#">О нас</a></li>
+  <header class="header">
+    <div class="container header__container">
+      <a href="#top" class="logo">
+        <span class="logo__icon">L</span>
+        <span class="logo__text">Learnify</span>
+      </a>
+      <nav class="nav" aria-label="Главное меню">
+        <ul class="nav__list">
+          <li><a href="#courses" class="nav__link">Курсы</a></li>
+          <li><a href="#features" class="nav__link">О школе</a></li>
+          <li><a href="#promo" class="nav__link">Преподаватели</a></li>
+          <li><a href="#reviews" class="nav__link">Отзывы</a></li>
         </ul>
       </nav>
-
-      <div class="header-actions">
-        <form class="search-form">
-          <label for="site-search" class="visually-hidden">Поиск по блогу</label>
-          <input id="site-search" type="text" placeholder="Поиск по блогу...">
-          <button type="submit">Найти</button>
-        </form>
-        <a href="#" class="btn-login">Войти</a>
+      <div class="header__actions">
+        <button class="btn btn--ghost" type="button">Войти</button>
+        <a href="#promo" class="btn btn--primary">Регистрация</a>
       </div>
     </div>
   </header>
 
-  <!-- Основное содержимое -->
-  <main class="container main-layout">
-    
-    <div class="content-column">
-      
-      <!-- 2. Hero-секция -->
-      <section class="hero-section">
-        <div class="hero-text">
-          <h1>Открывай мир вместе с нами</h1>
-          <p>Путешествия вдохновляют, расширяют горизонты и делают жизнь ярче. Делимся маршрутами, советами и личными историями из разных уголков планеты.</p>
-          <a href="#articles" class="btn-primary">Найти свое путешествие</a>
+  <main id="top">
+    <section class="hero">
+      <div class="container hero__container">
+        <div class="hero__content">
+          <span class="hero__badge badge--animated">ОНЛАЙН-ОБРАЗОВАНИЕ</span>
+          <h1 class="hero__title">Знания сегодня — твои возможности завтра</h1>
+          <p class="hero__subtitle">
+            Современные курсы для личного и профессионального роста. Учись в удобном формате, развивай навыки и достигай целей.
+          </p>
+          <div class="hero__buttons">
+            <a href="#courses" class="btn btn--primary btn--glow">Выбрать курс →</a>
+            <a href="#features" class="btn btn--outline">Узнать больше</a>
+          </div>
+          <div class="hero__stats">
+            <div class="stat">
+              <strong>500+</strong>
+              <span>курсов</span>
+            </div>
+            <div class="stat">
+              <strong>50 000+</strong>
+              <span>студентов</span>
+            </div>
+            <div class="stat">
+              <strong>4.9</strong>
+              <span>средняя оценка</span>
+            </div>
+          </div>
         </div>
-
-        <figure class="hero-media">
-          <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MDAiIGhlaWdodD0iMzAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjMDI4NGM3Ii8+PGNpcmNsZSBjeD0iNDgwIiBjeT0iNzAiIHI9IjM1IiBmaWxsPSIjZmRlMDQ3Ii8+PHBvbHlnb24gcG9pbnRzPSIwLDMwMCAxODAsMTIwIDM1MCwzMDAiIGZpbGw9IiMwMzY5YTEiLz48cG9seWdvbiBwb2ludHM9IjIyMCwzMDAgNDIwLDkwIDYwMCwzMDAiIGZpbGw9IiMwNzU5ODUiLz48L3N2Zz4=" alt="Путешественник с картой в горах">
-          <figcaption>«Мир — это книга, и те, кто не путешествуют, читают только одну страницу»</figcaption>
-        </figure>
-
-        <ul class="hero-features">
-          <li><strong>Реальные маршруты</strong> и советы</li>
-          <li><strong>Яркие фото</strong> и честные отзывы</li>
-          <li><strong>Вдохновение</strong> для новых открытий</li>
-        </ul>
-      </section>
-
-      <!-- 3. Популярные статьи -->
-      <section id="articles" class="articles-section">
-        <div class="section-header">
-          <h2>Популярные статьи</h2>
-          <a href="#" class="view-all">Все статьи →</a>
-        </div>
-
-        <div class="articles-grid">
-          <article class="article-card">
-            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjMzhiZGY4Ii8+PHJlY3QgeT0iMTMwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSI3MCIgZmlsbD0iIzAyODRjNyIvPjxjaXJjbGUgY3g9IjMyMCIgY3k9IjUwIiByPSIyNSIgZmlsbD0iI2ZlZjA4YSIvPjwvc3ZnPg==" alt="Побережье Италии">
-            <div class="article-body">
-              <h3>Идеальные выходные в Италии</h3>
-              <p>Маршрут по живописным городам, вкусная кухня и атмосфера настоящей Европы.</p>
-              <div class="article-meta">
-                <time datetime="2025-05-12">12 мая 2025</time> • 5 мин • 128
-              </div>
-            </div>
-          </article>
-
-          <article class="article-card">
-            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjMGYxNzJhIi8+PHBhdGggZD0iTTAsNjAgUTE1MCwyMCAzMDAsNzAgVDQwMCw1MCIgc3Ryb2tlPSIjMzRkMzk5IiBzdHJva2Utd2lkdGg9IjE4IiBmaWxsPSJub25lIi8+PHBvbHlnb24gcG9pbnRzPSI1MCwyMDAgMjAwLDgwIDM1MCwyMDAiIGZpbGw9IiMxZTI5M2IiLz48L3N2Zz4=" alt="Водопад в Исландии">
-            <div class="article-body">
-              <h3>Невероятная природа Исландии</h3>
-              <p>Вулканы, водопады и северное сияние — путешествие, которое останется в сердце.</p>
-              <div class="article-meta">
-                <time datetime="2025-05-08">8 мая 2025</time> • 8 мин • 94
-              </div>
-            </div>
-          </article>
-
-          <article class="article-card">
-            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMjAwIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjN2RkM2ZjIi8+PHJlY3QgeT0iMTQwIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSI2MCIgZmlsbD0iI2ZkZTY4YSIvPjxyZWN0IHk9IjExNSIgd2lkdGg9IjEwMCUiIGhlaWdodD0iMjUiIGZpbGw9IiMwZWE1ZTkiLz48L3N2Zz4=" alt="Пляж в Таиланде">
-            <div class="article-body">
-              <h3>Что нужно знать перед поездкой в Таиланд</h3>
-              <p>Виза, бюджет, особенности культуры и полезные лайфхаки для новичков.</p>
-              <div class="article-meta">
-                <time datetime="2025-04-28">28 апреля 2025</time> • 6 мин • 210
-              </div>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <!-- 4. Полезные советы -->
-      <section class="tips-section">
-        <div class="section-header">
-          <h2>Полезные советы</h2>
-        </div>
-
-        <div class="tips-grid">
-          <article class="tip-card">
-            <h3>Как спланировать путешествие</h3>
-            <p>Пошаговый план подготовки от выбора маршрута до возвращения домой.</p>
-            <a href="#">Читать →</a>
-          </article>
-
-          <article class="tip-card">
-            <h3>Как сэкономить в поездке</h3>
-            <p>Рабочие способы путешествовать больше и тратить меньше.</p>
-            <a href="#">Читать →</a>
-          </article>
-
-          <article class="tip-card">
-            <h3>Безопасность в путешествии</h3>
-            <p>Как избежать неприятностей и быть готовым к любым ситуациям.</p>
-            <a href="#">Читать →</a>
-          </article>
-
-          <article class="tip-card">
-            <h3>Как делать красивые фото</h3>
-            <p>Простые советы для ярких снимков с любого ракурса.</p>
-            <a href="#">Читать →</a>
-          </article>
-        </div>
-      </section>
-
-    </div>
-
-    <!-- 5. Боковая панель (Aside) -->
-    <aside class="sidebar">
-      
-      <section class="widget">
-        <h3>Категории</h3>
-        <ul class="category-list">
-          <li><a href="#"><span>Европа</span> <span class="badge">45</span></a></li>
-          <li><a href="#"><span>Азия</span> <span class="badge">38</span></a></li>
-          <li><a href="#"><span>Америка</span> <span class="badge">27</span></a></li>
-          <li><a href="#"><span>Африка</span> <span class="badge">18</span></a></li>
-          <li><a href="#"><span>Океания</span> <span class="badge">12</span></a></li>
-          <li><a href="#"><span>Советы</span> <span class="badge">32</span></a></li>
-        </ul>
-      </section>
-
-      <section class="widget subscribe-widget">
-        <h3>Подпишитесь на обновления</h3>
-        <p>Получайте новые статьи, маршруты и полезные советы на email.</p>
-        <form class="subscribe-form">
-          <label for="sub-email" class="visually-hidden">Ваш email</label>
-          <input id="sub-email" type="email" placeholder="Ваш email" required>
-          <button type="submit" class="btn-primary">Подписаться</button>
-        </form>
-      </section>
-
-      <section class="widget">
-        <h3>Популярные направления</h3>
-        <ul class="destinations-list">
-          <li>
-            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCI+PHJlY3Qgd2lkdGg9IjIwIiBoZWlnaHQ9IjYwIiBmaWxsPSIjMTZhMzRhIi8+PHJlY3QgeD0iMjAiIHdpZHRoPSIyMCIgaGVpZ2h0PSI2MCIgZmlsbD0iI2Y4ZmFmYyIvPjxyZWN0IHg9IjQwIiB3aWR0aD0iMjAiIGhlaWdodD0iNjAiIGZpbGw9IiNkYzI2MjYiLz48L3N2Zz4=" alt="Италия">
-            <div>
-              <strong>Италия</strong>
-              <span>Рим, Флоренция, Венеция</span>
-            </div>
-          </li>
-          <li>
-            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCI+PHJlY3Qgd2lkdGg9IjYwIiBoZWlnaHQ9IjYwIiBmaWxsPSIjZjhmYWZjIi8+PGNpcmNsZSBjeD0iMzAiIGN5PSIzMCIgcj0iMTQiIGZpbGw9IiNkYzI2MjYiLz48L3N2Zz4=" alt="Япония">
-            <div>
-              <strong>Япония</strong>
-              <span>Токио, Киото, Осака</span>
-            </div>
-          </li>
-          <li>
-            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCI+PHJlY3Qgd2lkdGg9IjYwIiBoZWlnaHQ9IjYwIiBmaWxsPSIjMDI4NGM3Ii8+PGNpcmNsZSBjeD0iMzAiIGN5PSIzMCIgcj0iMTYiIGZpbGw9IiNmZGUwNDciLz48L3N2Zz4=" alt="Таиланд">
-            <div>
-              <strong>Таиланд</strong>
-              <span>Бангкок, Пхукет, Краби</span>
-            </div>
-          </li>
-          <li>
-            <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCI+PHJlY3Qgd2lkdGg9IjYwIiBoZWlnaHQ9IjYwIiBmaWxsPSIjMDM2OWExIi8+PHBvbHlnb24gcG9pbnRzPSIwLDYwIDMwLDIwIDYwLDYwIiBmaWxsPSIjZTJlOGYwIi8+PC9zdmc+" alt="Исландия">
-            <div>
-              <strong>Исландия</strong>
-              <span>Рейкьявик, Золотое кольцо</span>
-            </div>
-          </li>
-        </ul>
-      </section>
-
-    </aside>
-
-  </main>
-
-  <!-- 6. Подвал сайта -->
-  <footer class="site-footer">
-    <div class="container footer-grid">
-      <div class="footer-brand">
-        <a href="#" class="logo">TravelLife</a>
-        <p>Ваш проводник в мире увлекательных путешествий и ярких открытий.</p>
-        <div class="socials">
-          <a href="#">VK</a>
-          <a href="#">TG</a>
-          <a href="#">YT</a>
+        <div class="hero__media">
+          <img src="images/hero.png" alt="Интерактивная платформа онлайн-обучения Learnify">
         </div>
       </div>
+    </section>
 
+    <section id="features" class="features">
+      <div class="container">
+        <ul class="features__grid">
+          <li class="feature-item">
+            <div class="feature-item__icon">📚</div>
+            <div>
+              <h3>Актуальные знания</h3>
+              <p>от экспертов</p>
+            </div>
+          </li>
+          <li class="feature-item">
+            <div class="feature-item__icon">💻</div>
+            <div>
+              <h3>Удобный формат</h3>
+              <p>видео-уроки</p>
+            </div>
+          </li>
+          <li class="feature-item">
+            <div class="feature-item__icon">♾️</div>
+            <div>
+              <h3>Доступ навсегда</h3>
+              <p>к материалам</p>
+            </div>
+          </li>
+          <li class="feature-item">
+            <div class="feature-item__icon">💬</div>
+            <div>
+              <h3>Поддержка сообщества</h3>
+              <p>и наставников</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="courses" class="courses">
+      <div class="container">
+        <div class="section-header">
+          <h2>Популярные курсы</h2>
+          <a href="#promo" class="link-arrow">Смотреть все →</a>
+        </div>
+        <div class="courses__grid">
+          <article class="course-card">
+            <div class="course-card__image">
+              <img src="images/course-web.png" alt="Окно редактора кода для курса веб-разработки">
+            </div>
+            <div class="course-card__body">
+              <span class="tag tag--blue">IT и программирование</span>
+              <h3>Веб-разработка с нуля</h3>
+              <p>Освойте современные технологии и создайте свой первый проект.</p>
+              <div class="course-card__footer">
+                <span>⏱ 12 часов</span>
+                <span>⭐ 4.9</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <div class="course-card__image">
+              <img src="images/course-design.png" alt="Макет интерфейса для курса UI/UX дизайна">
+            </div>
+            <div class="course-card__body">
+              <span class="tag tag--cyan">Дизайн</span>
+              <h3>UI/UX дизайн для начинающих</h3>
+              <p>Научитесь создавать красивые и удобные интерфейсы.</p>
+              <div class="course-card__footer">
+                <span>⏱ 10 часов</span>
+                <span>⭐ 4.9</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <div class="course-card__image">
+              <img src="images/course-marketing.png" alt="График роста показателей для курса Digital-маркетинга">
+            </div>
+            <div class="course-card__body">
+              <span class="tag tag--amber">Маркетинг</span>
+              <h3>Digital-маркетинг в 2025 году</h3>
+              <p>Стратегии, инструменты и практика от экспертов рынка.</p>
+              <div class="course-card__footer">
+                <span>⏱ 8 часов</span>
+                <span>⭐ 4.7</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <div class="course-card__image">
+              <img src="images/course-comm.png" alt="Диалоговые окна для курса эффективных коммуникаций">
+            </div>
+            <div class="course-card__body">
+              <span class="tag tag--green">Бизнес</span>
+              <h3>Эффективные коммуникации</h3>
+              <p>Научитесь уверенно общаться и достигать своих целей.</p>
+              <div class="course-card__footer">
+                <span>⏱ 6 часов</span>
+                <span>⭐ 4.9</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="promo" class="promo">
+      <div class="container">
+        <div class="promo__box">
+          <div class="promo__text">
+            <h2>Начни учиться уже сегодня</h2>
+            <p>Получите доступ ко всем курсам, новым материалам и сообществу единомышленников.</p>
+            <form class="promo__form" action="#" method="post">
+              <label for="user-email" class="visually-hidden">Ваш email для регистрации</label>
+              <input id="user-email" type="email" name="email" placeholder="Введите ваш email" required>
+              <button type="submit" class="btn btn--primary btn--glow">Зарегистрироваться →</button>
+            </form>
+          </div>
+          <ul class="promo__perks">
+            <li>Гибкие цены и скидки</li>
+            <li>Сертификат по окончании</li>
+            <li>Учись с любого устройства</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="reviews">
+      <div class="container">
+        <div class="section-header">
+          <h2>Отзывы студентов</h2>
+          <a href="#top" class="link-arrow">Наверх ↑</a>
+        </div>
+        <div class="reviews__grid">
+          <blockquote class="review-card">
+            <p class="review-card__quote">
+              Курс превзошёл все ожидания! Материал подан очень доступно, сразу можно применить на практике.
+            </p>
+            <footer class="review-card__author">
+              <div>
+                <strong>Мария С.</strong>
+                <span>Веб-дизайнер</span>
+              </div>
+              <span class="stars">★★★★★</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="review-card">
+            <p class="review-card__quote">
+              Отличная подача, много практики и полезных советов. Уже нашёл новую работу благодаря этому курсу!
+            </p>
+            <footer class="review-card__author">
+              <div>
+                <strong>Алексей К.</strong>
+                <span>Frontend-разработчик</span>
+              </div>
+              <span class="stars">★★★★★</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="review-card">
+            <p class="review-card__quote">
+              Очень вдохновляющее обучение! Поддержка кураторов и сообщества — это отдельный плюс!
+            </p>
+            <footer class="review-card__author">
+              <div>
+                <strong>Елена П.</strong>
+                <span>Маркетолог</span>
+              </div>
+              <span class="stars">★★★★★</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__container">
+      <div class="logo">
+        <span class="logo__icon">L</span>
+        <span class="logo__text">Learnify</span>
+      </div>
+      <p class="footer__copy">© 2025 Learnify. Все права защищены.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
