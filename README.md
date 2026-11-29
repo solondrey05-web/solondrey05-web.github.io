@@ -14,7 +14,7 @@
 - **Группа:** ИСТ-35
 - **Вариант:** 14 — Онлайн-школа «Learnify»
 - **Ссылка на репозиторий:** [://github.com](https://://github.com)
-- **Ссылка на опубликованную страницу:** [solondrey05-web.github.io/lab-6](https://github.io)
+- **Ссылка на опубликованную страницу:** [[solondrey05-web.github.io](https://github.io)](https://solondrey05-web.github.io/lab-6/)
 - **Ссылка на каталог работы:** [://github.com/tree/main/lab-6](https://://github.com/tree/main/lab-6)
 
 
