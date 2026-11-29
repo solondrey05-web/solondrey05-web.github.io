@@ -28,8 +28,8 @@
 - **Группа:** ИСТ-35
 - **Вариант:** 14 — Конференция «TechSummit»
 - **Ссылка на репозиторий:** [://github.com](https://://github.com)
-- **Ссылка на опубликованную страницу:** [solondrey05-web.github.io](https://github.io)
-- **Ссылка на каталог работы:** [://github.com/tree/main/lab-7](https://://github.com/tree/main/lab-7)
+- **Ссылка на опубликованную страницу:** [[solondrey05-web.github.io](https://github.io)](https://solondrey05-web.github.io/lab-7/)
+- **Ссылка на каталог работы:** [://github.com/tree/main/lab-6](https://://github.com/tree/main/lab-7)
 
 ## Описание работы
 Адаптивная веб-страница технической конференции «TechSummit», разработанная с использованием CSS Grid и Flexbox:
