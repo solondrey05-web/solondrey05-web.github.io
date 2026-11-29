@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HomeLand — Сервис поиска недвижимости</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<input type="checkbox" id="mobileToggle" class="state-input">
+
+<div class="page-wrapper">
+
+<nav class="navbar navbar-expand-lg bg-white border-bottom py-3">
+    <div class="container">
+        <a class="fw-bold fs-4 d-flex align-items-center gap-2" href="#">
+            <span class="bg-brand rounded-2 px-2 py-1 fs-5">🏠</span>
+            <span>Home<span class="text-brand">Land</span></span>
+        </a>
+        <div class="navbar-collapse">
+            <ul class="navbar-nav mx-auto fw-medium">
+                <li><a class="nav-link active" href="#catalog">Купить</a></li>
+                <li><a class="nav-link" href="#catalog">Снять</a></li>
+                <li><a class="nav-link" href="#catalog">Новостройки</a></li>
+                <li><a class="nav-link" href="#advantages">О сервисе</a></li>
+            </ul>
+            <div class="d-flex flex-wrap align-items-center gap-2">
+                <div class="dropdown">
+                    <button class="btn btn-light btn-sm fw-medium" type="button">📍 Москва ▾</button>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Москва</a></li>
+                        <li><a class="dropdown-item" href="#">Санкт-Петербург</a></li>
+                        <li><a class="dropdown-item" href="#">Казань</a></li>
+                    </ul>
+                </div>
+                <a href="#catalog" class="btn btn-light btn-sm">❤️ Избранное</a>
+                <button class="btn btn-light btn-sm" type="button">👤</button>
+                <label for="modalAdd" class="btn btn-brand btn-sm px-3">Разместить объявление</label>
+                <label for="mobileToggle" class="btn btn-dark btn-sm px-3">
+                    <span class="label-phone">📱 Телефон</span>
+                    <span class="label-pc">💻 ПК</span>
+                </label>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<section class="container my-4">
+    <div class="hero-section p-4 p-lg-5 shadow-sm">
+        <div class="row align-items-center g-4">
+            <div class="col-lg-6">
+                <span class="badge bg-white text-brand mb-3 px-3 py-2 rounded-pill shadow-sm">✔ Проверенная база недвижимости</span>
+                <h1 class="display-5 mb-3">Найдите свой идеальный дом</h1>
+                <p class="lead text-secondary mb-4">Квартиры, дома и новостройки в одном месте. Удобный поиск, проверенные объекты, безопасные сделки без лишних переплат.</p>
+                <div class="d-flex flex-wrap gap-3">
+                    <a href="#catalog" class="btn btn-brand btn-lg px-4">Подобрать жильё</a>
+                    <a href="#advantages" class="btn btn-outline-secondary btn-lg px-4">▶ Как это работает?</a>
+                </div>
+            </div>
+            <div class="col-lg-6 position-relative">
+                <div class="hero-img-box shadow img-house"><div class="img-placeholder" style="font-size: 6rem;">🏡</div></div>
+                <div class="floating-badge p-3 position-absolute top-0 end-0 m-3 d-none d-sm-flex align-items-center gap-2">
+                    <span class="bg-brand rounded-circle p-2">🏢</span>
+                    <div><div class="fw-bold small">Более 10 000</div><div class="text-muted" style="font-size: 0.75rem;">проверенных объектов</div></div>
+                </div>
+                <div class="floating-badge p-3 position-absolute bottom-0 end-0 m-3 d-none d-sm-flex align-items-center gap-2">
+                    <span class="bg-warning rounded-circle p-2">🛡</span>
+                    <div><div class="fw-bold small">Безопасные сделки</div><div class="text-muted" style="font-size: 0.75rem;">с юридической проверкой</div></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="container mb-5">
+    <div class="card shadow-sm p-3 p-md-4">
+        <input type="radio" name="deal" id="deal1" class="state-input" checked>
+        <input type="radio" name="deal" id="deal2" class="state-input">
+        <input type="radio" name="deal" id="deal3" class="state-input">
+
+        <div class="nav-pills search-tabs gap-2 mb-3">
+            <label for="deal1" class="nav-link px-4">Купить</label>
+            <label for="deal2" class="nav-link px-4">Снять</label>
+            <label for="deal3" class="nav-link px-4">Новостройки</label>
+        </div>
+
+        <form action="#catalog" class="row g-3 align-items-end">
+            <div class="col-12 col-md-6 col-lg-3"><label class="form-label small text-muted fw-medium">Тип недвижимости</label><div class="input-group"><span class="input-group-text">🏠</span><select class="form-select"><option>Квартира</option><option>Частный дом</option><option>Апартаменты</option></select></div></div>
+            <div class="col-12 col-md-6 col-lg-3"><label class="form-label small text-muted fw-medium">Город или район</label><div class="input-group"><span class="input-group-text">📍</span><input type="text" class="form-control" value="Москва"></div></div>
+            <div class="col-12 col-md-6 col-lg-2"><label class="form-label small text-muted fw-medium">Комнатность</label><select class="form-select"><option>Любой вариант</option><option>Студия</option><option>1 комната</option><option>2 комнаты</option><option>3+ комнаты</option></select></div>
+            <div class="col-12 col-md-6 col-lg-2"><label class="form-label small text-muted fw-medium">Цена, ₽</label><div class="input-group"><input type="text" class="form-control" placeholder="от"><input type="text" class="form-control" placeholder="до"></div></div>
+            <div class="col-12 col-lg-2 d-grid"><a href="#catalog" class="btn btn-brand py-2">🔍 Найти</a></div>
+        </form>
+    </div>
+</section>
+
+<section id="advantages" class="container mb-5">
+    <div class="row g-3">
+        <div class="col-12 col-sm-6 col-lg-3"><div class="bg-white p-3 rounded-4 shadow-sm h-100 d-flex align-items-center gap-3"><div class="bg-light rounded-3 p-3 fs-4">✅</div><div><h6 class="mb-1">Проверенные объекты</h6><p class="text-muted small mb-0">Ручная модерация</p></div></div></div>
+        <div class="col-12 col-sm-6 col-lg-3"><div class="bg-white p-3 rounded-4 shadow-sm h-100 d-flex align-items-center gap-3"><div class="bg-light rounded-3 p-3 fs-4">💳</div><div><h6 class="mb-1">Выгодные условия</h6><p class="text-muted small mb-0">Ипотека от 6%</p></div></div></div>
+        <div class="col-12 col-sm-6 col-lg-3"><div class="bg-white p-3 rounded-4 shadow-sm h-100 d-flex align-items-center gap-3"><div class="bg-light rounded-3 p-3 fs-4">🎧</div><div><h6 class="mb-1">Поддержка 24/7</h6><p class="text-muted small mb-0">Помощь на каждом этапе</p></div></div></div>
+        <div class="col-12 col-sm-6 col-lg-3"><div class="bg-white p-3 rounded-4 shadow-sm h-100 d-flex align-items-center gap-3"><div class="bg-light rounded-3 p-3 fs-4">🏙</div><div><h6 class="mb-1">Более 10 000 объектов</h6><p class="text-muted small mb-0">Квартиры и дома</p></div></div></div>
+    </div>
+</section>
+<section id="catalog" class="container mb-5">
+    <input type="radio" name="cat" id="catAll" class="state-input" checked>
+    <input type="radio" name="cat" id="catFlat" class="state-input">
+    <input type="radio" name="cat" id="catHouse" class="state-input">
+    <input type="radio" name="cat" id="catNew" class="state-input">
+    <input type="radio" name="cat" id="catComm" class="state-input">
+
+    <div class="catalog-header d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+        <h2 class="mb-0">Популярные предложения</h2>
+        <div class="cat-pills d-flex flex-wrap gap-2">
+            <label for="catAll" class="nav-link">Все</label>
+            <label for="catFlat" class="nav-link">Квартиры</label>
+            <label for="catHouse" class="nav-link">Дома</label>
+            <label for="catNew" class="nav-link">Новостройки</label>
+            <label for="catComm" class="nav-link">Коммерческая</label>
+        </div>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-3 property-item" data-category="flat">
+            <div class="card property-card shadow-sm h-100">
+                <div class="property-img-wrap img-flat"><div class="img-placeholder">🛋</div><div class="position-absolute top-0 start-0 m-2 d-flex gap-1"><span class="badge bg-success">Проверено</span><span class="badge bg-primary">Новое</span></div><input type="checkbox" id="fav1" class="fav-check" checked><label for="fav1" class="fav-btn"></label></div>
+                <div class="card-body">
+                    <h5 class="mb-1">2-комнатная квартира</h5><p class="text-muted small mb-2">📍 Москва, ул. Ленина, 15</p>
+                    <div class="d-flex justify-content-between text-secondary small border-top border-bottom py-2 my-2"><span>📐 58 м²</span><span>🚪 2 комн.</span><span>🏢 12/17 эт.</span></div>
+                    <div class="mt-auto pt-2 d-flex justify-content-between align-items-center"><span class="fw-bold fs-5 text-dark">12 900 000 ₽</span><label for="modal1" class="btn btn-brand btn-sm px-3">Подробнее</label></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3 property-item" data-category="new">
+            <div class="card property-card shadow-sm h-100">
+                <div class="property-img-wrap img-new"><div class="img-placeholder">🏢</div><div class="position-absolute top-0 start-0 m-2 d-flex gap-1"><span class="badge bg-danger">Скидка -5%</span><span class="badge bg-success">Проверено</span></div><input type="checkbox" id="fav2" class="fav-check"><label for="fav2" class="fav-btn"></label></div>
+                <div class="card-body">
+                    <h5 class="mb-1">3-комнатная квартира</h5><p class="text-muted small mb-2">📍 Москва, ул. Пушкина, 5</p>
+                    <div class="d-flex justify-content-between text-secondary small border-top border-bottom py-2 my-2"><span>📐 76 м²</span><span>🚪 3 комн.</span><span>🏢 8/14 эт.</span></div>
+                    <div class="mt-auto pt-2 d-flex justify-content-between align-items-center"><span class="fw-bold fs-5 text-dark">14 800 000 ₽</span><label for="modal2" class="btn btn-brand btn-sm px-3">Подробнее</label></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3 property-item" data-category="house">
+            <div class="card property-card shadow-sm h-100">
+                <div class="property-img-wrap img-house"><div class="img-placeholder">🏡</div><div class="position-absolute top-0 start-0 m-2 d-flex gap-1"><span class="badge bg-primary">Новое</span></div><input type="checkbox" id="fav3" class="fav-check"><label for="fav3" class="fav-btn"></label></div>
+                <div class="card-body">
+                    <h5 class="mb-1">Частный дом</h5><p class="text-muted small mb-2">📍 Московская обл., Одинцово</p>
+                    <div class="d-flex justify-content-between text-secondary small border-top border-bottom py-2 my-2"><span>📐 135 м²</span><span>🚪 4 комн.</span><span>🌲 8 сот.</span></div>
+                    <div class="mt-auto pt-2 d-flex justify-content-between align-items-center"><span class="fw-bold fs-5 text-dark">18 500 000 ₽</span><label for="modal3" class="btn btn-brand btn-sm px-3">Подробнее</label></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3 property-item" data-category="commercial">
+            <div class="card property-card shadow-sm h-100">
+                <div class="property-img-wrap img-office"><div class="img-placeholder">💼</div><div class="position-absolute top-0 start-0 m-2 d-flex gap-1"><span class="badge bg-success">Проверено</span></div><input type="checkbox" id="fav4" class="fav-check"><label for="fav4" class="fav-btn"></label></div>
+                <div class="card-body">
+                    <h5 class="mb-1">Офисное помещение</h5><p class="text-muted small mb-2">📍 Москва, ул. Тверская, 22</p>
+                    <div class="d-flex justify-content-between text-secondary small border-top border-bottom py-2 my-2"><span>📐 210 м²</span><span>💼 Open space</span><span>🏢 4 эт.</span></div>
+                    <div class="mt-auto pt-2 d-flex justify-content-between align-items-center"><span class="fw-bold fs-5 text-dark">25 000 000 ₽</span><label for="modal4" class="btn btn-brand btn-sm px-3">Подробнее</label></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="container mb-5">
+    <div class="bg-brand rounded-4 p-4 p-md-5 shadow-sm">
+        <div class="row align-items-center g-4">
+            <div class="col-lg-6"><h3 class="mb-2">Будьте в курсе новых предложений</h3><p class="mb-0 text-white-50">Подпишитесь на рассылку и получайте лучшие объекты первыми без спама.</p></div>
+            <div class="col-lg-6"><form action="#catalog" class="input-group"><input type="email" class="form-control" placeholder="Введите ваш email" required><button class="btn btn-dark px-4" type="submit">Подписаться</button></form></div>
+        </div>
+    </div>
+</section>
+
+<footer class="pt-5 pb-4">
+    <div class="container">
+        <div class="row g-4 mb-4">
+            <div class="col-12 col-md-4"><a class="d-flex align-items-center gap-2 text-white fw-bold fs-4 mb-3" href="#"><span class="bg-brand rounded-2 px-2 py-1 fs-5">🏠</span><span>HomeLand</span></a><p class="small mb-3">Надёжная недвижимость для вашей семьи.</p></div>
+            <div class="col-6 col-md-2"><h6 class="text-white mb-3">Каталог</h6><ul class="small d-flex flex-column gap-2"><li><a href="#catalog">Квартиры</a></li><li><a href="#catalog">Дома</a></li><li><a href="#catalog">Новостройки</a></li></ul></div>
+            <div class="col-6 col-md-2"><h6 class="text-white mb-3">Компания</h6><ul class="small d-flex flex-column gap-2"><li><a href="#advantages">О сервисе</a></li><li><a href="#">Контакты</a></li></ul></div>
+            <div class="col-6 col-md-2"><h6 class="text-white mb-3">Помощь</h6><ul class="small d-flex flex-column gap-2"><li><a href="#">Ипотека</a></li><li><a href="#">Безопасность</a></li></ul></div>
+            <div class="col-6 col-md-2"><h6 class="text-white mb-3">Контакты</h6><ul class="small d-flex flex-column gap-2"><li class="text-white fw-medium">📞 +7 (495) 123-45-67</li><li>✉ info@homeland.ru</li></ul></div>
+        </div>
+        <div class="border-top border-secondary pt-3 d-flex flex-wrap justify-content-between small"><span>© 2026 HomeLand. Все права защищены.</span><span>Политика конфиденциальности</span></div>
+    </div>
+</footer>
+
+<!-- Модальные окна на чистом CSS -->
+<input type="checkbox" id="modal1" class="modal-toggle"><div class="modal-backdrop-custom"><div class="modal-box"><div class="d-flex justify-content-between mb-3"><h5 class="mb-0">2-комнатная квартира</h5><label for="modal1" class="btn btn-light btn-sm">✕</label></div><div class="fs-4 fw-bold text-brand mb-2">12 900 000 ₽</div><p class="text-muted small mb-2">📍 Москва, ул. Ленина, 15</p><p class="mb-4">Светлая квартира с дизайнерским ремонтом в 5 минутах от метро.</p><div class="d-flex justify-content-end"><label for="modal1" class="btn btn-brand">Закрыть</label></div></div></div>
+<input type="checkbox" id="modal2" class="modal-toggle"><div class="modal-backdrop-custom"><div class="modal-box"><div class="d-flex justify-content-between mb-3"><h5 class="mb-0">3-комнатная квартира</h5><label for="modal2" class="btn btn-light btn-sm">✕</label></div><div class="fs-4 fw-bold text-brand mb-2">14 800 000 ₽</div><p class="text-muted small mb-2">📍 Москва, ул. Пушкина, 5</p><p class="mb-4">Просторная семейная квартира в новом ЖК бизнес-класса.</p><div class="d-flex justify-content-end"><label for="modal2" class="btn btn-brand">Закрыть</label></div></div></div>
+<input type="checkbox" id="modal3" class="modal-toggle"><div class="modal-backdrop-custom"><div class="modal-box"><div class="d-flex justify-content-between mb-3"><h5 class="mb-0">Частный дом</h5><label for="modal3" class="btn btn-light btn-sm">✕</label></div><div class="fs-4 fw-bold text-brand mb-2">18 500 000 ₽</div><p class="text-muted small mb-2">📍 Московская обл., Одинцово</p><p class="mb-4">Современный загородный коттедж с участком 8 соток.</p><div class="d-flex justify-content-end"><label for="modal3" class="btn btn-brand">Закрыть</label></div></div></div>
+<input type="checkbox" id="modal4" class="modal-toggle"><div class="modal-backdrop-custom"><div class="modal-box"><div class="d-flex justify-content-between mb-3"><h5 class="mb-0">Офисное помещение</h5><label for="modal4" class="btn btn-light btn-sm">✕</label></div><div class="fs-4 fw-bold text-brand mb-2">25 000 000 ₽</div><p class="text-muted small mb-2">📍 Москва, ул. Тверская, 22</p><p class="mb-4">Готовый офис с отделкой в деловом центре Москвы.</p><div class="d-flex justify-content-end"><label for="modal4" class="btn btn-brand">Закрыть</label></div></div></div>
