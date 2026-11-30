@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Интерактивная викторина — Вариант 14</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="quiz-container">
+    <header class="quiz-header">
+      <h1>Интерактивная викторина</h1>
+      <div id="progress-container" class="progress-wrapper">
+        <span id="question-counter" class="counter">Вопрос 1 из 5</span>
+        <div class="progress-bar">
+          <div id="progress-fill" class="progress-fill"></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Экран вопроса -->
+    <section id="quiz-screen" class="screen active">
+      <h2 id="question-text" class="question-text">Текст вопроса</h2>
+      
+      <ul id="options-list" class="options-list">
+        <!-- Варианты ответов генерируются динамически через JS -->
+      </ul>
+
+      <!-- Сообщения об ошибках и обратная связь -->
+      <div id="feedback-message" class="feedback hidden" role="alert"></div>
+
+      <div class="controls">
+        <button id="next-btn" class="btn btn-primary" type="button">Далее</button>
+      </div>
+    </section>
+
+    <!-- Итоговый экран -->
+    <section id="result-screen" class="screen hidden">
+      <h2>Викторина завершена!</h2>
+      <p id="result-score" class="result-score"></p>
+      <p id="result-comment" class="result-comment"></p>
+      <button id="restart-btn" class="btn btn-primary" type="button">Пройти заново</button>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
