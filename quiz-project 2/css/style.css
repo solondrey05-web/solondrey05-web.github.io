@@ -1,0 +1,171 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+    background-color: #f0f4f8;
+    color: #1e293b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 16px;
+}
+
+.quiz-container {
+    background: #ffffff;
+    width: 100%;
+    max-width: 600px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    padding: 28px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Шапка и прогресс-бар */
+.quiz-header {
+    margin-bottom: 24px;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    font-weight: 600;
+    color: #64748b;
+    margin-bottom: 8px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 8px;
+    background-color: #e2e8f0;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0%;
+    background-color: #3b82f6;
+    transition: width 0.3s ease;
+}
+
+.question-text {
+    font-size: 20px;
+    margin-bottom: 20px;
+    line-height: 1.4;
+}
+
+/* Варианты ответов и их состояния */
+.options-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.option-btn {
+    text-align: left;
+    padding: 14px 18px;
+    font-size: 16px;
+    background-color: #f8fafc;
+    border: 2px solid #cbd5e1;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    color: #1e293b;
+}
+
+.option-btn:hover:not(:disabled) {
+    background-color: #eff6ff;
+    border-color: #3b82f6;
+}
+
+/* Состояние: правильный выбор */
+.option-btn.correct {
+    background-color: #dcfce7;
+    border-color: #22c55e;
+    color: #14532d;
+    font-weight: 600;
+}
+
+/* Состояние: ошибочный выбор */
+.option-btn.wrong {
+    background-color: #fee2e2;
+    border-color: #ef4444;
+    color: #7f1d1d;
+}
+
+/* Состояние: недоступно после выбора ответа */
+.option-btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.85;
+}
+
+/* Обратная связь и ошибки */
+.feedback-message {
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+.feedback-message.success {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+.feedback-message.error {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+/* Кнопки управления */
+.quiz-footer {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.btn {
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.primary-btn {
+    background-color: #3b82f6;
+    color: #ffffff;
+}
+
+.primary-btn:hover {
+    background-color: #2563eb;
+}
+
+/* Итоговый экран */
+#result-screen {
+    text-align: center;
+}
+
+.final-score {
+    font-size: 24px;
+    font-weight: 700;
+    color: #3b82f6;
+    margin: 16px 0 8px;
+}
+
+.result-comment {
+    color: #64748b;
+    margin-bottom: 24px;
+}
